@@ -16,7 +16,7 @@ import streamlit as st
 # Bağlantıyı alırken 1. soruya 1234, 2. soruya deneme yazılmış olmalı.
 # Boş bırakılırsa fişte anket butonu görünmez.
 # ---------------------------------------------------------------------------
-SURVEY_PREFILL_LINK = ""
+SURVEY_PREFILL_LINK = "https://docs.google.com/forms/d/e/1FAIpQLSfdVBhw5iWBmaZSPFNSewegy8wdhB6TDlXejTNLp22gDkFaBw/viewform?usp=pp_url&entry.2103734416=1234&entry.488770651=deneme"
 PLACEHOLDER_TOTAL = "1234"
 PLACEHOLDER_ITEMS = "deneme"
 
